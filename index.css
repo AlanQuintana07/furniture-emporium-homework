@@ -1,0 +1,42 @@
+p {
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+main{
+    background-color: rgb(89, 176, 89);
+    padding-left: 30px;
+    padding-top: 5px;
+}
+
+header{
+    font-family: cursive
+}
+
+article {
+    background-color: rgb(248, 213, 170);
+    max-width: 500px;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+body{
+    margin: 0%;
+    margin-bottom: 20px;
+    background-color: rgb(89, 176, 89);
+
+}
+
+.cost{
+    color: black;
+}
+
+.newcost{
+    color: red;
+}
+
+.newbutton{
+    cursor: pointer;
+}
